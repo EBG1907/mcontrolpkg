@@ -25,6 +25,9 @@ setup(
             'Pdcontroller=mcontrolpkg.pd_controller:main',
             'Phasecontroller=mcontrolpkg.phase_controller:main',
             'F710=mcontrolpkg.F710:main',
+            'F710yeni=mcontrolpkg.F710yeni:main',
+            'dynamixel=mcontrolpkg.Dynamixel:main',
+
         ],
     },
 )
